@@ -6,7 +6,7 @@ import SkillCard from '../components/SkillCard/SkillCard';
 const SKILLS = [
   { name: 'HTML5', level: 'Advanced', icon: '🌐' },
   { name: 'CSS3', level: 'Advanced', icon: '🎨' },
-  { name: 'JavaScript', level: 'Advanced', icon: '⚡' },
+  { name: 'JavaScript', level: 'Intermediate', icon: '⚡' },
   { name: 'React', level: 'Intermediate', icon: '⚛️' }
 ];
 
@@ -24,7 +24,7 @@ function About() {
 
       <section style={{ marginTop: '40px' }}>
         <h2>GitHub Activity</h2>
-        <GitHubStats username='rakeshdotkr' />
+        <GitHubStats username='GokulGowda17' />
       </section>
     </div>
   );

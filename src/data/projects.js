@@ -3,37 +3,37 @@ export const categories = ['all', 'web', 'fullstack', 'auth'];
 export const projectsData = [
   {
     id: 1,
-    title: 'BookMyShow Clone',
-    description: 'Full-stack movie ticket booking platform',
+    title: 'Omeglu Clone',
+    description: 'Simple random chat app',
     longDesc:
-      'A MERN stack clone of BookMyShow with movie listings, seat selection, booking history, and user authentication.',
-    tech: ['MongoDB', 'Express', 'React', 'Node.js'],
-    category: 'fullstack',
+      'A lightweight chat application inspired by Omegle, allowing users to connect randomly and chat in real-time using WebSockets.',
+    tech: ['Node.js', 'Express', 'Socket.io'],
+    category: 'web',
     featured: true,
     liveUrl: '#',
     githubUrl: '#'
   },
   {
     id: 2,
-    title: 'React + Spring Boot App',
-    description: 'Full-stack application with REST APIs',
+    title: 'Meme Generator',
+    description: 'Create and share memes',
     longDesc:
-      'A responsive web app built with React frontend and Spring Boot backend, featuring RESTful APIs, CRUD operations, and secure authentication.',
-    tech: ['React', 'Spring Boot', 'Java', 'REST API'],
-    category: 'fullstack',
+      'A fun app where users can upload images, add text overlays, and generate memes to download or share.',
+    tech: ['React', 'CSS', 'Canvas API'],
+    category: 'web',
     featured: true,
     liveUrl: '#',
     githubUrl: '#'
   },
   {
     id: 3,
-    title: 'MERN Todo App',
-    description: 'Task manager with JWT auth',
+    title: 'E-Commerce Store',
+    description: 'Shopping cart + payments',
     longDesc:
-      'A full-featured todo application with user registration, login, and task management using MongoDB, Express, React, and Node.js.',
-    tech: ['MongoDB', 'Express', 'React', 'Node.js'],
-    category: 'auth',
-    featured: false,
+      'A full-stack e-commerce app with product listings, cart, checkout, and payment integration using Stripe.',
+    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Stripe'],
+    category: 'fullstack',
+    featured: true,
     liveUrl: '#',
     githubUrl: '#'
   },
@@ -51,12 +51,12 @@ export const projectsData = [
   },
   {
     id: 5,
-    title: 'Habit Tracker',
-    description: 'Daily habit tracking app',
+    title: 'Email Verification System',
+    description: 'Verify accounts via email',
     longDesc:
-      'A MERN-based habit tracker allowing users to create habits, track daily progress, and visualize streaks over time.',
-    tech: ['MongoDB', 'Express', 'React', 'Node.js'],
-    category: 'web',
+      'An authentication system where users must verify their email before accessing the app. Includes token-based verification links.',
+    tech: ['Node.js', 'Express', 'MongoDB', 'Nodemailer'],
+    category: 'auth',
     featured: false,
     liveUrl: '#',
     githubUrl: '#'
